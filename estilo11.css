@@ -1,0 +1,14 @@
+body {
+    background-color: #eeeeee;
+}
+
+/* Los selectores de ID usan el símbolo # en CSS */
+#titulo-principal {
+    color: #ff0000;
+}
+
+#palabra-clave {
+    color: #000000;
+    background-color: #ffff00;
+    font-style: italic;
+}
